@@ -10,7 +10,16 @@ assert.equal(
     captureMode: CAPTURE_MODES.APPEND,
     locked: false
   }),
-  "Helloworld"
+  "Hello world"
+);
+assert.equal(
+  applyCapturedText({
+    currentText: "Hello ",
+    capturedText: " world",
+    captureMode: CAPTURE_MODES.APPEND,
+    locked: false
+  }),
+  "Hello world"
 );
 assert.equal(
   applyCapturedText({
@@ -38,11 +47,11 @@ assert.equal(session.status, SESSION_STATUS.BUFFER_BUILDING);
 
 session = runCommand(session, { type: "setCaptureMode", mode: CAPTURE_MODES.APPEND });
 session = runCommand(session, { type: "captureSelection", text: " second" });
-assert.equal(session.sourceText, "firstsecond");
+assert.equal(session.sourceText, "first second");
 
 session = runCommand(session, { type: "toggleLock" });
 session = runCommand(session, { type: "captureSelection", text: " ignored" });
-assert.equal(session.sourceText, "firstsecond");
+assert.equal(session.sourceText, "first second");
 
 session = runCommand(session, { type: "updateSourceText", text: "manual" });
 assert.equal(session.sourceMode, "manual");

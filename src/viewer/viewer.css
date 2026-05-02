@@ -642,7 +642,10 @@ body {
   cursor: pointer;
 }
 
-.pdf-document[data-editor-tool="comment"] .annotationEditorLayer,
+.pdf-document[data-editor-tool="comment"] .annotationEditorLayer {
+  cursor: default;
+}
+
 .pdf-document[data-editor-tool="comment"] .annotationEditorLayer .freeTextEditor,
 .pdf-document[data-editor-tool="comment"] .annotationEditorLayer .highlightEditor,
 .pdf-document[data-editor-tool="comment"] .annotationEditorLayer .inkEditor {

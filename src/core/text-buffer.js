@@ -11,7 +11,9 @@ export function applyCapturedText({ currentText, capturedText, captureMode, lock
   }
 
   if (captureMode === CAPTURE_MODES.APPEND) {
-    return `${currentText || ""}${nextText}`;
+    const baseText = currentText || "";
+    const separator = baseText && !/\s$/.test(baseText) ? " " : "";
+    return `${baseText}${separator}${nextText}`;
   }
   return nextText;
 }

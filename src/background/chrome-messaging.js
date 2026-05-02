@@ -177,6 +177,11 @@ async function handleOcrOverlayResult(message, sender) {
   if (Number.isInteger(sender.tab?.id) && sender.tab.id !== tabId) {
     throw new Error("OCR sender tab mismatch");
   }
+  const session = await getSession(tabId);
+  if (!session?.pluginOpen) {
+    return null;
+  }
+  await saveSession(runCommand(session, { type: "ocrExtracting" }));
   const tab = await chrome.tabs.get(tabId);
   return processOcrCapture(tabId, tab.windowId, message.data);
 }
