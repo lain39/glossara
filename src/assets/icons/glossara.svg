@@ -1,0 +1,78 @@
+<svg width="1254" height="1254" viewBox="0 0 1254 1254" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ribbonGrad" x1="470" y1="150" x2="790" y2="1160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A3BCF"/>
+      <stop offset="28%" stop-color="#10C7F4"/>
+      <stop offset="58%" stop-color="#0B59EA"/>
+      <stop offset="82%" stop-color="#0E7EF2"/>
+      <stop offset="100%" stop-color="#2AD7FF"/>
+    </linearGradient>
+    <linearGradient id="leftFlare" x1="51" y1="636" x2="652" y2="636" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A4FE0" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#25CFFF" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#82E5FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D3F5FF" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rightFlare" x1="714" y1="637" x2="1206" y2="637" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9F7FF" stop-opacity="1"/>
+      <stop offset="22%" stop-color="#83E3FF" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#22CBFF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0A4FE0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sparkGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(643 783) rotate(90) scale(3.2 3.2)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#BDF4FF"/>
+      <stop offset="100%" stop-color="#28CFFF"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0 1254) scale(1 -1)" fill-rule="evenodd">
+    <path fill="url(#leftFlare)" d="M 569 745
+C 569.37 648.3652 651.9633 638.3014 652 638
+C 652.0963 638.4373 568.0703 617.0627 568 522
+C 569.8945 624.1974 481.4388 618.1359 482 619
+C 480.2817 618.7145 50.385 637.9522 51 636
+C 50.2673 637.708 481.8943 655.0319 482 655
+C 482.3759 656.6418 568.9574 651.6915 569 745
+Z"/>
+    <path fill="url(#rightFlare)" d="M 714 677
+C 741.8802 664.4908 748.2134 662.3864 770 658
+C 960.7934 638.394 1088.8 647.7083 1206 637
+C 970.4354 627.4888 838.0195 625.3899 763 614
+C 740.9657 646.9512 724.029 664.0382 714 677
+Z"/>
+    <path fill="url(#ribbonGrad)" d="M 724 1158
+C 779.7694 1158.442 785.0218 1093.1714 772 1042
+C 754.5448 973.4067 723.4073 914.4711 691 860
+C 676.7029 835.9691 641.0624 779.9605 641 781
+C 641.6656 781.998 683.0844 859.752 696 887
+C 701.6118 900.4548 712.8257 919.217 727 961
+C 734.9692 984.4915 745.4701 1026.8829 730 1051
+C 713.2472 1077.1167 676.5611 1077.1588 646 1064
+C 601.8004 1044.9687 563.6633 1006.6566 553 954
+C 540.2983 891.2777 580.4609 828.7629 603 795
+C 677.4944 683.4095 854.9672 588.4533 776 386
+C 759.4573 343.5884 737.4243 305.8316 711 273
+C 664.9324 215.7621 563.566 123.9914 488 183
+C 463.3372 202.2589 454.4189 256.7567 463 302
+C 475.4877 367.8407 500.7435 419.1151 533 465
+C 541.1412 476.5808 558.7896 500.7942 559 500
+C 559.0007 500.2512 544.9993 475.9988 538 464
+C 519.3757 432.2081 505.9795 394.363 497 354
+C 488.2413 314.6292 499.0788 272.7225 522 258
+C 546.8884 242.014 580.7524 257.9044 598 270
+C 646.4754 303.9953 673.3706 354.9582 690 421
+C 732.1013 588.2012 614.8574 685.7492 562 783
+C 531.6797 838.7853 521.4409 928.6036 550 994
+C 565.4292 1029.3307 589.7757 1060.0935 614 1087
+C 683.5673 1164.2701 712.9327 1158.5633 724 1158
+Z"/>
+    <path fill="url(#sparkGrad)" d="M 643 785
+C 643.3333 784.3334 643.6667 783.6666 644 783
+C 643.6667 783.6666 643.3333 784.3334 643 785
+Z"/>
+    <path fill="url(#sparkGrad)" d="M 642 783
+C 642.3333 782.3334 642.6667 781.6666 643 781
+C 642.6667 781.6666 642.3333 782.3334 642 783
+Z"/>
+  </g>
+</svg>

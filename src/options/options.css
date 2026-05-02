@@ -1,0 +1,202 @@
+.options-shell {
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.settings-form {
+  display: grid;
+  gap: 16px;
+  padding: 24px 0;
+}
+
+.options-header {
+  padding: 0 2px 4px;
+}
+
+.options-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: var(--glossara-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.options-header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 650;
+}
+
+.options-header p {
+  margin: 0;
+}
+
+.options-link {
+  flex: 0 0 auto;
+  border-radius: 999px;
+  padding: 6px 12px;
+  color: var(--glossara-active-text);
+  background: var(--glossara-active-bg);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.options-link:hover {
+  background: var(--glossara-active-bg-hover);
+}
+
+.settings-section {
+  display: grid;
+  gap: 14px;
+  border: 1px solid var(--glossara-line);
+  border-radius: 12px;
+  background: var(--glossara-panel);
+  padding: 16px;
+}
+
+.settings-section h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.conditional-section {
+  display: grid;
+  gap: 14px;
+}
+
+.conditional-section[hidden] {
+  display: none;
+}
+
+.shortcut-grid[hidden] {
+  display: none;
+}
+
+.field,
+.checkbox-field {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.checkbox-field {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+
+.field-grid,
+.shortcut-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.shortcut-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--glossara-line);
+  border-radius: 8px;
+  color: var(--glossara-text);
+  background: var(--glossara-field);
+  font: inherit;
+}
+
+input,
+select {
+  height: 36px;
+  padding: 0 10px;
+}
+
+textarea {
+  min-height: 92px;
+  padding: 10px;
+  line-height: 1.45;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--glossara-accent);
+  outline: 2px solid var(--glossara-active-bg);
+}
+
+.shortcut-input {
+  max-width: 96px;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 2px 12px;
+}
+
+button {
+  min-height: 36px;
+  border: 1px solid transparent;
+  border-radius: 18px;
+  padding: 0 16px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+.primary-button {
+  color: var(--glossara-accent-text);
+  background: var(--glossara-accent);
+}
+
+.primary-button:not(:disabled):hover {
+  background: var(--glossara-accent-hover);
+}
+
+.secondary-button {
+  color: var(--glossara-active-text);
+  border-color: var(--glossara-line);
+  background: var(--glossara-active-bg);
+}
+
+.secondary-button:not(:disabled):hover {
+  background: var(--glossara-active-bg-hover);
+}
+
+.status-text {
+  min-height: 20px;
+  margin: 0;
+  color: var(--glossara-muted);
+  font-size: 13px;
+}
+
+@media (max-width: 680px) {
+  .field-grid,
+  .shortcut-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

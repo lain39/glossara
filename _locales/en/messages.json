@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "Glossara"
+  },
+  "appDescription": {
+    "message": "Translate selected text and PDF snippets with your OpenAI-compatible API URL."
+  },
+  "actionTitle": {
+    "message": "Open Glossara"
+  }
+}

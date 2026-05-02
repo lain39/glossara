@@ -1,0 +1,173 @@
+body {
+  min-width: 0;
+  background: var(--glossara-bg);
+}
+
+.sidepanel-shell {
+  display: grid;
+  grid-template-rows: auto auto auto auto;
+  align-content: start;
+  gap: 0;
+  min-height: 100vh;
+  padding: 0;
+  background: var(--glossara-bg);
+}
+
+.controls-card {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 12px;
+  background: var(--glossara-bg);
+}
+
+.mode-row,
+.action-row {
+  display: grid;
+  gap: 8px;
+}
+
+.mode-row {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.action-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+button {
+  appearance: none;
+  min-height: 0;
+  border: 1px solid var(--glossara-line);
+  border-radius: 7px;
+  color: var(--glossara-text);
+  background: var(--glossara-control);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.icon-button {
+  display: grid;
+  height: 32px;
+  padding: 0;
+  place-items: center;
+  line-height: 1;
+  color: var(--glossara-text);
+  background: var(--glossara-control);
+}
+
+.icon-button svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
+.icon-button:not(:disabled):hover,
+.icon-button.is-active {
+  color: var(--glossara-active-text);
+  border-color: var(--glossara-active-border);
+  background: var(--glossara-active-bg-hover);
+}
+
+.icon-button.is-locked {
+  color: var(--glossara-active-text);
+  border-color: var(--glossara-active-border);
+  background: var(--glossara-active-bg-hover);
+  box-shadow: inset 0 0 0 1px var(--glossara-active-border);
+}
+
+.secondary-action {
+  height: 36px;
+  color: var(--glossara-text);
+  background: var(--glossara-control);
+}
+
+.secondary-action:not(:disabled):hover {
+  color: var(--glossara-active-text);
+  border-color: var(--glossara-active-border);
+  background: var(--glossara-active-bg);
+}
+
+.primary-action {
+  height: 36px;
+  color: var(--glossara-accent-text);
+  border-color: var(--glossara-accent);
+  background: var(--glossara-accent);
+}
+
+.primary-action:not(:disabled):hover {
+  background: var(--glossara-accent-hover);
+}
+
+.text-section {
+  display: grid;
+  gap: 6px;
+  padding: 0 12px 12px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.text-section label {
+  color: var(--glossara-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.section-meta {
+  color: var(--glossara-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+textarea,
+.translation-output {
+  width: 100%;
+  min-height: 150px;
+  border: 1px solid var(--glossara-line);
+  border-radius: 6px;
+  color: var(--glossara-text);
+  background: var(--glossara-field);
+  padding: 12px 14px;
+  font: 13px/1.5 "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+textarea {
+  resize: vertical;
+}
+
+textarea:focus {
+  border-color: var(--glossara-accent);
+  outline: 2px solid var(--glossara-active-bg);
+}
+
+.translation-output {
+  margin: 0;
+  min-height: 190px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow: auto;
+  resize: none;
+}
+
+.translation-output.is-empty {
+  color: var(--glossara-muted);
+}
+
+.status-text {
+  margin: 0;
+  padding: 0 12px 12px;
+  color: var(--glossara-muted);
+  font-size: 12px;
+}

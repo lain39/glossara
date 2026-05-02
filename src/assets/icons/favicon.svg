@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 646 646" height="646" width="646">
+  <style>
+    :root {
+      --icon-color: #474747;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --icon-color: #c7c7c7;
+      }
+    }
+  </style>
+  <path d="M38 133C38 80 80 38 133 38L513 38C566 38 609 80 609 133L609 513C609 566 566 609 513 609L133 609C80 609 38 566 38 513Z" stroke="var(--icon-color)" stroke-width="47" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/>
+
+  <text x="102" y="462" fill="var(--icon-color)" font-family="Cambria,Cambria_MSFontService,sans-serif" font-weight="700" font-size="378">G</text>
+
+  <path d="M427 38L427 623" stroke="var(--icon-color)" stroke-width="47" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/>
+
+  <path d="M410 323C471 323 520 273 520 212L520 212C520 273 569 323 631 323L631 323C569 323 520 372 520 433L520 433C520 372 471 323 410 323Z" fill="var(--icon-color)" fill-rule="evenodd"/>
+</svg>

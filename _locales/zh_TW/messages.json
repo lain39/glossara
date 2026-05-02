@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "Glossara"
+  },
+  "appDescription": {
+    "message": "使用相容 OpenAI 的 API URL 翻譯選取文字和 PDF 片段。"
+  },
+  "actionTitle": {
+    "message": "開啟 Glossara"
+  }
+}

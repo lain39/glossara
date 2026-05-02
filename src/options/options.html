@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta http-equiv="Content-Language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Glossara</title>
+    <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../ui/theme.css">
+    <link rel="stylesheet" href="./options.css">
+  </head>
+  <body>
+    <main class="page-shell options-shell">
+      <form id="settingsForm" class="settings-form">
+        <header class="options-header">
+          <p id="appName" class="eyebrow"></p>
+          <div class="options-title-row">
+            <h1 id="settingsTitle"></h1>
+            <a id="documentationLink" class="options-link" href="https://github.com/lain39/glossara" target="_blank" rel="noopener noreferrer"></a>
+          </div>
+        </header>
+
+        <section class="settings-section">
+          <h2 id="translationApiTitle"></h2>
+          <div class="field-grid">
+            <label class="field">
+              <span id="translationFormatLabel"></span>
+              <select id="translationFormatSelect" name="translationFormat"></select>
+            </label>
+
+            <label class="field">
+              <span id="translationModelLabel"></span>
+              <input id="translationModelInput" name="translationModel" type="text" autocomplete="off" spellcheck="false">
+            </label>
+          </div>
+
+          <label class="field">
+            <span id="translationApiUrlLabel"></span>
+            <input id="translationApiUrlInput" name="translationApiUrl" type="url" autocomplete="off" spellcheck="false">
+            <small id="translationResolvedApiUrl" class="muted"></small>
+          </label>
+
+          <label class="field">
+            <span id="translationApiKeyLabel"></span>
+            <input id="translationApiKeyInput" name="translationApiKey" type="password" autocomplete="off" spellcheck="false">
+          </label>
+
+          <div class="field-grid">
+            <label class="field">
+              <span id="targetLanguageLabel"></span>
+              <select id="targetLanguageSelect" name="targetLanguage"></select>
+            </label>
+          </div>
+        </section>
+
+        <section class="settings-section">
+          <h2 id="ocrApiTitle"></h2>
+          <label class="checkbox-field">
+            <input id="ocrUsesTranslationApiInput" name="ocrUsesTranslationApi" type="checkbox">
+            <span id="ocrUsesTranslationApiLabel"></span>
+          </label>
+
+          <div id="ocrApiFields" class="conditional-section">
+            <div class="field-grid">
+              <label class="field">
+                <span id="ocrFormatLabel"></span>
+                <select id="ocrFormatSelect" name="ocrFormat"></select>
+              </label>
+
+              <label class="field">
+                <span id="ocrModelLabel"></span>
+                <input id="ocrModelInput" name="ocrModel" type="text" autocomplete="off" spellcheck="false">
+              </label>
+            </div>
+
+            <label class="field">
+              <span id="ocrApiUrlLabel"></span>
+              <input id="ocrApiUrlInput" name="ocrApiUrl" type="url" autocomplete="off" spellcheck="false">
+              <small id="ocrResolvedApiUrl" class="muted"></small>
+            </label>
+
+            <label class="field">
+              <span id="ocrApiKeyLabel"></span>
+              <input id="ocrApiKeyInput" name="ocrApiKey" type="password" autocomplete="off" spellcheck="false">
+            </label>
+          </div>
+        </section>
+
+        <section class="settings-section">
+          <label class="field">
+            <span id="translationInstructionsLabel"></span>
+            <textarea id="translationInstructionsInput" name="translationInstructions" rows="5" spellcheck="false"></textarea>
+          </label>
+
+          <label class="field">
+            <span id="ocrInstructionsLabel"></span>
+            <textarea id="ocrInstructionsInput" name="ocrInstructions" rows="4" spellcheck="false"></textarea>
+          </label>
+        </section>
+
+        <section class="settings-section">
+          <h2 id="pdfShortcutsTitle"></h2>
+          <label class="checkbox-field">
+            <input id="pdfShortcutsEnabledInput" name="pdfShortcutsEnabled" type="checkbox">
+            <span id="pdfShortcutsEnabledLabel"></span>
+          </label>
+
+          <div id="pdfShortcutFields" class="shortcut-grid">
+            <label class="field">
+              <span id="shortcutAppendLabel"></span>
+              <input id="pdfShortcutAppendInput" name="pdfShortcutAppend" class="shortcut-input" maxlength="1" spellcheck="false">
+            </label>
+            <label class="field">
+              <span id="shortcutOcrLabel"></span>
+              <input id="pdfShortcutOcrInput" name="pdfShortcutOcr" class="shortcut-input" maxlength="1" spellcheck="false">
+            </label>
+            <label class="field">
+              <span id="shortcutRedoMaskLabel"></span>
+              <input id="pdfShortcutRedoMaskInput" name="pdfShortcutRedoMask" class="shortcut-input" maxlength="1" spellcheck="false">
+            </label>
+            <label class="field">
+              <span id="shortcutLockLabel"></span>
+              <input id="pdfShortcutLockInput" name="pdfShortcutLock" class="shortcut-input" maxlength="1" spellcheck="false">
+            </label>
+            <label class="field">
+              <span id="shortcutClearLabel"></span>
+              <input id="pdfShortcutClearInput" name="pdfShortcutClear" class="shortcut-input" maxlength="1" spellcheck="false">
+            </label>
+            <label class="field">
+              <span id="shortcutTranslateLabel"></span>
+              <input id="pdfShortcutTranslateInput" name="pdfShortcutTranslate" class="shortcut-input" maxlength="1" spellcheck="false">
+            </label>
+          </div>
+        </section>
+
+        <footer class="actions">
+          <button id="saveButton" type="submit" class="primary-button"></button>
+          <button id="testButton" type="button" class="secondary-button"></button>
+          <p id="statusText" class="status-text" role="status"></p>
+        </footer>
+      </form>
+    </main>
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>
